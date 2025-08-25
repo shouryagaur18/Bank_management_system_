@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Welcome</h2>
+    <p>Balance: {{ balance }}</p>
+    <a href="/deposit">Deposit</a> |
+    <a href="/withdraw">Withdraw</a> |
+    <a href="/transactions">Transaction History</a> |
+    <a href="/logout">Logout</a>
+</body>
+</html>

@@ -1,0 +1,126 @@
+/* ----------------------------
+   Base + Layout
+----------------------------- */
+:root{
+  --bg: #0f172a;           /* slate-900 */
+  --panel: #111827;        /* gray-900 */
+  --muted: #94a3b8;        /* slate-400 */
+  --text: #e5e7eb;         /* gray-200 */
+  --accent: #22c55e;       /* green-500 */
+  --accent-2: #3b82f6;     /* blue-500 */
+  --danger: #ef4444;       /* red-500 */
+  --ring: rgba(59,130,246,.35);
+  --border: rgba(148,163,184,.18);
+  --shadow: 0 10px 25px rgba(0,0,0,.35);
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  color: var(--text);
+  background:
+    radial-gradient(1200px 800px at 80% -20%, rgba(59,130,246,.15), transparent 60%),
+    radial-gradient(1000px 700px at -10% 120%, rgba(34,197,94,.12), transparent 60%),
+    var(--bg);
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+
+/* Page wrapper that works even without extra HTML wrappers */
+h2 {
+  margin: 0 0 18px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: .2px;
+}
+
+/* Card look for any form block on page */
+form {
+  display: inline-block;
+  width: min(540px, 92vw);
+  background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(6px);
+  text-align: left;
+}
+
+/* Center headings above forms/tables */
+body > h2,
+body > p,
+body > a,
+body > table,
+body > div,
+body > form {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Subtle paragraph styling (e.g., balance line) */
+p {
+  color: var(--text);
+  opacity: .95;
+  margin: 10px 0 18px;
+  font-size: 16px;
+}
+
+/* ----------------------------
+   Links (default + as buttons)
+----------------------------- */
+a {
+  color: var(--accent-2);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover { text-decoration: underline; }
+
+/* Turn plain links into pill buttons in navbar-like rows */
+body > a,                      /* dashboard links row */
+a.nav, a.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  margin: 6px 6px 0 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(255,255,255,.03);
+  text-decoration: none;
+  transition: transform .06s ease, box-shadow .2s ease, background .2s ease;
+}
+
+body > a:hover,
+a.nav:hover, a.btn:hover {
+  background: rgba(255,255,255,.06);
+  text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(0,0,0,.25);
+}
+
+/* Specialize some common actions by URL (no HTML change needed) */
+a[href*="/logout"] { border-color: rgba(239,68,68,.35); color: #fecaca; }
+a[href*="/deposit"] { border-color: rgba(34,197,94,.35); }
+a[href*="/withdraw"] { border-color: rgba(234,179,8,.35); }
+a[href*="/transactions"] { border-color: rgba(59,130,246,.35); }
+
+/* ----------------------------
+   Form fields
+----------------------------- */
+label {
+  display: block;
+  margin: 10px 2px 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+input[type="text"],
+input[type="p]()
